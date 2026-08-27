@@ -1,0 +1,3 @@
+.screen h1{margin:0 0 25px;color:#fff;font-size:clamp(1rem,2vw,1.35rem);letter-spacing:.08em;text-transform:uppercase}.screen h1::before{content:"// ";color:#55765a}.terminal::after{content:"PRODUCTION · SHA 8F2A1C · VERIFIED";display:block;padding:12px 15px;border-top:1px solid #326c38;color:#55765a;font-size:9px}.theme[aria-pressed=true]{box-shadow:3px 3px 0 #28542d}.copy:hover{background:#b6ffbd;color:#090b0a}html[data-theme=light] .screen h1{color:#162419}
+main{width:min(100%,1240px);margin-inline:auto;grid-template-columns:150px minmax(0,900px);justify-content:center}.terminal{width:100%}
+@media(max-width:650px){main{width:100%;display:block}.terminal::after{font-size:8px;line-height:1.5}.screen h1{line-height:1.45}}
